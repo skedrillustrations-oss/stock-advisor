@@ -308,6 +308,19 @@
    "targetPct": 13.7,
    "stopPct": 6.9,
    "result": "open"
+  },
+  {
+   "id": "DIB-2026-11-23",
+   "symbol": "DIB",
+   "name": "Dubai Islamic Bank",
+   "market": "DFM",
+   "tier": "Good",
+   "score": 62,
+   "date": "2026-11-23",
+   "entry": 8.56,
+   "targetPct": 11.2,
+   "stopPct": 5.6,
+   "result": "open"
   }
  ]
 }
