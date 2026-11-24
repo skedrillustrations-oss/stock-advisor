@@ -77,7 +77,10 @@
    "entry": 6.71,
    "targetPct": 17.5,
    "stopPct": 8.7,
-   "result": "open"
+   "result": "loss",
+   "exit_date": "2026-11-22",
+   "exit_price": 6.126,
+   "ret": -0.087
   },
   {
    "id": "CIEB-2026-11-17",
@@ -155,7 +158,10 @@
    "entry": 12.79,
    "targetPct": 11.2,
    "stopPct": 5.6,
-   "result": "open"
+   "result": "loss",
+   "exit_date": "2026-11-22",
+   "exit_price": 12.074,
+   "ret": -0.056
   },
   {
    "id": "EMAAR-2026-11-18",
@@ -288,6 +294,19 @@
    "entry": 14.7,
    "targetPct": 8.7,
    "stopPct": 4.4,
+   "result": "open"
+  },
+  {
+   "id": "EMFD-2026-11-22",
+   "symbol": "EMFD",
+   "name": "Emaar Misr",
+   "market": "EGX",
+   "tier": "Good",
+   "score": 73,
+   "date": "2026-11-22",
+   "entry": 11.99,
+   "targetPct": 13.7,
+   "stopPct": 6.9,
    "result": "open"
   }
  ]
