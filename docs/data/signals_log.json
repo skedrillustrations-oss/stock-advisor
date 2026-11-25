@@ -106,7 +106,10 @@
    "entry": 13.5,
    "targetPct": 17.8,
    "stopPct": 8.9,
-   "result": "open"
+   "result": "loss",
+   "exit_date": "2026-11-24",
+   "exit_price": 12.299,
+   "ret": -0.089
   },
   {
    "id": "EFIH-2026-11-17",
@@ -320,6 +323,32 @@
    "entry": 8.56,
    "targetPct": 11.2,
    "stopPct": 5.6,
+   "result": "open"
+  },
+  {
+   "id": "HRHO-2026-11-24",
+   "symbol": "HRHO",
+   "name": "EFG Holding",
+   "market": "EGX",
+   "tier": "Weak",
+   "score": 50,
+   "date": "2026-11-24",
+   "entry": 26.2,
+   "targetPct": 15.2,
+   "stopPct": 7.6,
+   "result": "open"
+  },
+  {
+   "id": "AMOC-2026-11-24",
+   "symbol": "AMOC",
+   "name": "Alexandria Mineral Oils",
+   "market": "EGX",
+   "tier": "High",
+   "score": 75,
+   "date": "2026-11-24",
+   "entry": 12.25,
+   "targetPct": 14.5,
+   "stopPct": 7.2,
    "result": "open"
   }
  ]
