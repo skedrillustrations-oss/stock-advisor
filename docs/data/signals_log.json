@@ -190,7 +190,10 @@
    "entry": 36.14,
    "targetPct": 11.2,
    "stopPct": 5.6,
-   "result": "open"
+   "result": "loss",
+   "exit_date": "2026-11-26",
+   "exit_price": 34.116,
+   "ret": -0.056
   },
   {
    "id": "DEWA-2026-11-18",
@@ -323,7 +326,10 @@
    "entry": 8.56,
    "targetPct": 11.2,
    "stopPct": 5.6,
-   "result": "open"
+   "result": "win",
+   "exit_date": "2026-11-26",
+   "exit_price": 9.519,
+   "ret": 0.112
   },
   {
    "id": "HRHO-2026-11-24",
@@ -349,6 +355,45 @@
    "entry": 12.25,
    "targetPct": 14.5,
    "stopPct": 7.2,
+   "result": "open"
+  },
+  {
+   "id": "EMIRATESNBD-2026-11-27",
+   "symbol": "EMIRATESNBD",
+   "name": "Emirates NBD",
+   "market": "DFM",
+   "tier": "High",
+   "score": 84,
+   "date": "2026-11-27",
+   "entry": 35.2,
+   "targetPct": 11.8,
+   "stopPct": 5.9,
+   "result": "open"
+  },
+  {
+   "id": "DFM-2026-11-27",
+   "symbol": "DFM",
+   "name": "Dubai Financial Market",
+   "market": "DFM",
+   "tier": "Good",
+   "score": 64,
+   "date": "2026-11-27",
+   "entry": 1.515,
+   "targetPct": 10.8,
+   "stopPct": 5.4,
+   "result": "open"
+  },
+  {
+   "id": "TECOM-2026-11-27",
+   "symbol": "TECOM",
+   "name": "TECOM Group",
+   "market": "DFM",
+   "tier": "Good",
+   "score": 62,
+   "date": "2026-11-27",
+   "entry": 3.34,
+   "targetPct": 11.6,
+   "stopPct": 5.8,
    "result": "open"
   }
  ]
