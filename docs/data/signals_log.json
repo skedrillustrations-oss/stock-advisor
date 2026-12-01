@@ -395,6 +395,19 @@
    "targetPct": 11.6,
    "stopPct": 5.8,
    "result": "open"
+  },
+  {
+   "id": "HELI-2026-11-29",
+   "symbol": "HELI",
+   "name": "Heliopolis Housing",
+   "market": "EGX",
+   "tier": "Good",
+   "score": 60,
+   "date": "2026-11-29",
+   "entry": 6.57,
+   "targetPct": 15.6,
+   "stopPct": 7.8,
+   "result": "open"
   }
  ]
 }
