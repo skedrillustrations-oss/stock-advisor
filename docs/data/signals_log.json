@@ -25,7 +25,10 @@
    "entry": 142.11,
    "targetPct": 15.4,
    "stopPct": 7.7,
-   "result": "open"
+   "result": "loss",
+   "exit_date": "2026-12-01",
+   "exit_price": 131.168,
+   "ret": -0.077
   },
   {
    "id": "SWDY-2026-11-17",
@@ -177,7 +180,10 @@
    "entry": 12.42,
    "targetPct": 10.8,
    "stopPct": 5.4,
-   "result": "open"
+   "result": "win",
+   "exit_date": "2026-11-30",
+   "exit_price": 13.761,
+   "ret": 0.108
   },
   {
    "id": "EMIRATESNBD-2026-11-18",
@@ -219,7 +225,10 @@
    "entry": 5.42,
    "targetPct": 9.5,
    "stopPct": 4.7,
-   "result": "open"
+   "result": "win",
+   "exit_date": "2026-11-30",
+   "exit_price": 5.935,
+   "ret": 0.095
   },
   {
    "id": "DU-2026-11-18",
@@ -232,7 +241,10 @@
    "entry": 12.9,
    "targetPct": 9.0,
    "stopPct": 4.5,
-   "result": "open"
+   "result": "win",
+   "exit_date": "2026-11-30",
+   "exit_price": 14.061,
+   "ret": 0.09
   },
   {
    "id": "AIRARABIA-2026-11-18",
@@ -407,6 +419,84 @@
    "entry": 6.57,
    "targetPct": 15.6,
    "stopPct": 7.8,
+   "result": "open"
+  },
+  {
+   "id": "TMGH-2026-12-01",
+   "symbol": "TMGH",
+   "name": "Talaat Moustafa Group",
+   "market": "EGX",
+   "tier": "Weak",
+   "score": 52,
+   "date": "2026-12-01",
+   "entry": 87.0,
+   "targetPct": 11.7,
+   "stopPct": 5.9,
+   "result": "open"
+  },
+  {
+   "id": "FWRY-2026-12-01",
+   "symbol": "FWRY",
+   "name": "Fawry",
+   "market": "EGX",
+   "tier": "Weak",
+   "score": 53,
+   "date": "2026-12-01",
+   "entry": 18.49,
+   "targetPct": 11.0,
+   "stopPct": 5.5,
+   "result": "open"
+  },
+  {
+   "id": "ETEL-2026-12-01",
+   "symbol": "ETEL",
+   "name": "Telecom Egypt",
+   "market": "EGX",
+   "tier": "High",
+   "score": 81,
+   "date": "2026-12-01",
+   "entry": 131.86,
+   "targetPct": 16.5,
+   "stopPct": 8.2,
+   "result": "open"
+  },
+  {
+   "id": "EMAAR-2026-12-01",
+   "symbol": "EMAAR",
+   "name": "Emaar Properties",
+   "market": "DFM",
+   "tier": "Good",
+   "score": 62,
+   "date": "2026-12-01",
+   "entry": 13.92,
+   "targetPct": 10.1,
+   "stopPct": 5.0,
+   "result": "open"
+  },
+  {
+   "id": "SALIK-2026-12-01",
+   "symbol": "SALIK",
+   "name": "Salik",
+   "market": "DFM",
+   "tier": "Good",
+   "score": 63,
+   "date": "2026-12-01",
+   "entry": 6.02,
+   "targetPct": 8.5,
+   "stopPct": 4.2,
+   "result": "open"
+  },
+  {
+   "id": "DU-2026-12-01",
+   "symbol": "DU",
+   "name": "Emirates Integrated Telecom (du)",
+   "market": "DFM",
+   "tier": "Good",
+   "score": 72,
+   "date": "2026-12-01",
+   "entry": 14.6,
+   "targetPct": 8.3,
+   "stopPct": 4.1,
    "result": "open"
   }
  ]
