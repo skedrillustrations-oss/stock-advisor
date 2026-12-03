@@ -498,6 +498,19 @@
    "targetPct": 8.3,
    "stopPct": 4.1,
    "result": "open"
+  },
+  {
+   "id": "MFPC-2026-12-02",
+   "symbol": "MFPC",
+   "name": "Misr Fertilizers (MOPCO)",
+   "market": "EGX",
+   "tier": "Good",
+   "score": 61,
+   "date": "2026-12-02",
+   "entry": 40.55,
+   "targetPct": 14.3,
+   "stopPct": 7.1,
+   "result": "open"
   }
  ]
 }
