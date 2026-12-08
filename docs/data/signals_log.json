@@ -510,7 +510,10 @@
    "entry": 40.55,
    "targetPct": 14.3,
    "stopPct": 7.1,
-   "result": "open"
+   "result": "loss",
+   "exit_date": "2026-12-06",
+   "exit_price": 37.671,
+   "ret": -0.071
   }
  ]
 }
