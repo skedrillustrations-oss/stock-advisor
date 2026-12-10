@@ -125,7 +125,10 @@
    "entry": 24.91,
    "targetPct": 14.9,
    "stopPct": 7.5,
-   "result": "open"
+   "result": "loss",
+   "exit_date": "2026-12-08",
+   "exit_price": 23.042,
+   "ret": -0.075
   },
   {
    "id": "ORWE-2026-11-17",
@@ -138,7 +141,10 @@
    "entry": 25.5,
    "targetPct": 16.5,
    "stopPct": 8.3,
-   "result": "open"
+   "result": "loss",
+   "exit_date": "2026-12-08",
+   "exit_price": 23.384,
+   "ret": -0.083
   },
   {
    "id": "CLHO-2026-11-17",
@@ -286,7 +292,10 @@
    "entry": 1.575,
    "targetPct": 8.0,
    "stopPct": 4.0,
-   "result": "open"
+   "result": "win",
+   "exit_date": "2026-12-08",
+   "exit_price": 1.701,
+   "ret": 0.08
   },
   {
    "id": "PARKIN-2026-11-18",
@@ -514,6 +523,32 @@
    "exit_date": "2026-12-06",
    "exit_price": 37.671,
    "ret": -0.071
+  },
+  {
+   "id": "EFIH-2026-12-08",
+   "symbol": "EFIH",
+   "name": "e-finance",
+   "market": "EGX",
+   "tier": "Good",
+   "score": 70,
+   "date": "2026-12-08",
+   "entry": 23.57,
+   "targetPct": 13.4,
+   "stopPct": 6.7,
+   "result": "open"
+  },
+  {
+   "id": "EMPOWER-2026-12-08",
+   "symbol": "EMPOWER",
+   "name": "Empower",
+   "market": "DFM",
+   "tier": "High",
+   "score": 89,
+   "date": "2026-12-08",
+   "entry": 1.7,
+   "targetPct": 8.0,
+   "stopPct": 4.0,
+   "result": "open"
   }
  ]
 }
