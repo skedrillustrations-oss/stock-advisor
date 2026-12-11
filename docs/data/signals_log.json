@@ -376,7 +376,10 @@
    "entry": 12.25,
    "targetPct": 14.5,
    "stopPct": 7.2,
-   "result": "open"
+   "result": "loss",
+   "exit_date": "2026-12-09",
+   "exit_price": 11.368,
+   "ret": -0.072
   },
   {
    "id": "EMIRATESNBD-2026-11-27",
@@ -548,6 +551,32 @@
    "entry": 1.7,
    "targetPct": 8.0,
    "stopPct": 4.0,
+   "result": "open"
+  },
+  {
+   "id": "AMOC-2026-12-09",
+   "symbol": "AMOC",
+   "name": "Alexandria Mineral Oils",
+   "market": "EGX",
+   "tier": "Good",
+   "score": 65,
+   "date": "2026-12-09",
+   "entry": 11.37,
+   "targetPct": 15.6,
+   "stopPct": 7.8,
+   "result": "open"
+  },
+  {
+   "id": "DIB-2026-12-11",
+   "symbol": "DIB",
+   "name": "Dubai Islamic Bank",
+   "market": "DFM",
+   "tier": "Weak",
+   "score": 51,
+   "date": "2026-12-11",
+   "entry": 9.91,
+   "targetPct": 12.3,
+   "stopPct": 6.2,
    "result": "open"
   }
  ]
