@@ -608,7 +608,10 @@
    "entry": 16.0,
    "targetPct": 10.0,
    "stopPct": 5.0,
-   "result": "open"
+   "result": "loss",
+   "exit_date": "2026-12-16",
+   "exit_price": 15.2,
+   "ret": -0.05
   },
   {
    "id": "COMI-2026-12-14",
@@ -634,6 +637,19 @@
    "entry": 107.55,
    "targetPct": 11.7,
    "stopPct": 5.8,
+   "result": "open"
+  },
+  {
+   "id": "DU-2026-12-16",
+   "symbol": "DU",
+   "name": "Emirates Integrated Telecom (du)",
+   "market": "DFM",
+   "tier": "Good",
+   "score": 72,
+   "date": "2026-12-16",
+   "entry": 15.6,
+   "targetPct": 11.9,
+   "stopPct": 5.9,
    "result": "open"
   }
  ]
