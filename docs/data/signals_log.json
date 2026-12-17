@@ -456,7 +456,10 @@
    "entry": 87.0,
    "targetPct": 11.7,
    "stopPct": 5.9,
-   "result": "open"
+   "result": "loss",
+   "exit_date": "2026-12-16",
+   "exit_price": 81.867,
+   "ret": -0.059
   },
   {
    "id": "FWRY-2026-12-01",
