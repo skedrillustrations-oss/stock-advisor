@@ -401,7 +401,10 @@
    "entry": 35.2,
    "targetPct": 11.8,
    "stopPct": 5.9,
-   "result": "open"
+   "result": "win",
+   "exit_date": "2026-12-28",
+   "exit_price": 39.354,
+   "ret": 0.118
   },
   {
    "id": "DFM-2026-11-27",
@@ -601,7 +604,10 @@
    "entry": 9.91,
    "targetPct": 12.3,
    "stopPct": 6.2,
-   "result": "open"
+   "result": "win",
+   "exit_date": "2026-12-28",
+   "exit_price": 11.129,
+   "ret": 0.123
   },
   {
    "id": "DU-2026-12-11",
@@ -682,6 +688,32 @@
    "entry": 23.28,
    "targetPct": 11.1,
    "stopPct": 5.6,
+   "result": "open"
+  },
+  {
+   "id": "EMIRATESNBD-2026-12-28",
+   "symbol": "EMIRATESNBD",
+   "name": "Emirates NBD",
+   "market": "DFM",
+   "tier": "Good",
+   "score": 65,
+   "date": "2026-12-28",
+   "entry": 39.46,
+   "targetPct": 8.0,
+   "stopPct": 4.0,
+   "result": "open"
+  },
+  {
+   "id": "DIB-2026-12-28",
+   "symbol": "DIB",
+   "name": "Dubai Islamic Bank",
+   "market": "DFM",
+   "tier": "Good",
+   "score": 60,
+   "date": "2026-12-28",
+   "entry": 11.0,
+   "targetPct": 9.6,
+   "stopPct": 4.8,
    "result": "open"
   }
  ]
